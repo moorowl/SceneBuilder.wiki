@@ -1,5 +1,3 @@
-# Saving a structure
-
 While holding the Structure Saver Tool (object ID `SceneBuilder:StructureSaverTool`), left-click one of the corners of your structure to select the first point, then left-click the opposite corner to select the second point. With both points set you can click and drag a point to make adjustments.
 
 Once you are happy with the dimensions, right-click to open the save menu. Enter a name for your scene and then click Save. The structure will be saved *server side* as a `.json` file in the following locations:
