@@ -1,5 +1,3 @@
-# Generating structures as scenes
-
 After saving a structure, the next step is to make it generate in-game. Inside your main mod folder, create the following folders:
 
 - `Data/SceneBuilder/<mod id>/Structures`
