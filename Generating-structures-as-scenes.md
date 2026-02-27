@@ -27,7 +27,7 @@ Scene files are `.json` files (similar to structures) that determine how a struc
 | Key | Data type | Description |
 | --- | --- | --- |
 | `maxOccurrences` | `integer` | Maximum amount of times the scene can generate per world. |
-| `biomesToSpawnIn` | `string[]` | A list of biome IDs the scene can generate in. Valid biome IDs are: `Slime` (Undergrounds), `Larva` (Clay Caves), `Stone` (Forgotten Ruins), `Nature` (Azeos' Wilderness), `Sea` (Sunken Sea), `Desert` (Desert of Beginnings), `Crystal` (Shimmering Frontier) and `Passage`. An empty list means the scene can generate in all biomes. |
+| `biomesToSpawnIn` | `string[]` | A list of biome IDs the scene can generate in. Valid biome IDs are: `Slime` (Undergrounds), `Larva` (Clay Caves), `Stone` (Forgotten Ruins), `Nature` (Azeos' Wilderness), `Sea` (Sunken Sea), `Desert` (Desert of Beginnings), `Crystal` (Shimmering Frontier), `Passage` and `Excavation` (Breaker's Reach). An empty list means the scene can generate in all biomes. |
 
 ### DungeonGenerationSettings
 
